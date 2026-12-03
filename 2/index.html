@@ -1,0 +1,15 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>確認チェック案2 進捗バー＋2×2</title>
+<meta property="og:title" content="公開待ちコックピット 確認チェック案2「進捗バー＋2×2」"><meta property="og:description" content="校閲ゲラ型コックピットの右欄に重ねた確認チェック欄。押して試せる実物モック。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://yukitchy.github.io/mina-checklist-compact-01/2/"><meta property="og:image" content="https://yukitchy.github.io/mina-checklist-compact-01/shots/2-pc.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23111'/%3E%3Cpath d='M3.5 8.5l3 3 6-7' stroke='%233F6E1E' stroke-width='2.4' fill='none'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Noto+Sans+JP:wght@400;500;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="../base.css">
+<style>.c2 .k{align-items:baseline;margin-bottom:6px}.c2 .k span{font:800 20px/1 "Inter Tight";color:var(--ink)}.c2 .k span small{font-size:13px;color:var(--gr);font-weight:600}
+.c2 .bar{display:grid;grid-template-columns:repeat(4,1fr);gap:3px;margin-bottom:8px}.c2 .bar i{height:4px;background:var(--sm);transition:background .2s}
+.c2 .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.c2 .ck{display:flex;align-items:center;gap:8px;height:30px;font-size:13px;white-space:nowrap}
+.c2 .ck i{flex:none;width:16px;height:16px;border:2px solid var(--ink);display:grid;place-items:center}
+.c2 .ck.on i{background:var(--g);border-color:var(--g)}.c2 .ck.on i::after{content:"";width:3px;height:7px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-.5px,-1px)}
+.c2 .ck.on{color:var(--gr)}</style></head><body>
+<script>window.PAGE={no:2,name:'進捗バー＋2×2',how:[["押す", "四角の行を押す。上のバーが1目盛りずつ埋まる"], ["数", "右上の大きい数字"]]};window.CK={html:N=>`<div class="box c2"><div class="k">確認チェック<span><span data-v="n"></span><small> / 4</small></span></div><div class="bar">${N.map((t,i)=>`<i data-seg="${i}"></i>`).join('')}</div><div class="grid">${N.map((t,i)=>`<button class="ck" data-ck="${i}"><i></i>${t}</button>`).join('')}</div></div>`,update:n=>document.querySelectorAll('.c2 .bar i').forEach((e,k)=>e.style.background=k<n?'var(--g)':'')};</script>
+<script src="../data.js"></script><script src="../ck.js"></script></body></html>

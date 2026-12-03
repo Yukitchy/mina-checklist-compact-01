@@ -1,0 +1,36 @@
+/* 案9「校閲ゲラ型」の地（本番 ~/oto-cockpit/kokai/index.html から要る所だけ写した）。各案は自分の<style>で .ckx（確認チェック欄）だけ足す */
+*{box-sizing:border-box;min-width:0}
+:root{--bg:#F7F5F3;--ink:#111;--ch:#222;--gr:#6A6559;--sm:#E2E2E2;--g:#3F6E1E;--gl:#E4EDD9;--y:#FFE228}
+body{margin:0;background:var(--bg);color:var(--ch);font:15px/1.7 "Inter Tight","Noto Sans JP",sans-serif}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+button:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.nav{display:flex;align-items:center;gap:24px;padding:0 32px;height:64px;border-bottom:1px solid var(--sm);position:sticky;top:0;background:var(--bg);z-index:5}
+.logo{flex:none;font:800 22px/1 "Inter Tight","Noto Sans JP";letter-spacing:-.02em;color:var(--ink)}
+.tab{flex:none;padding:7px 12px;border-radius:99px;font-size:14px;font-weight:500;color:var(--gr);white-space:nowrap}.tab.on{background:var(--ink);color:#fff}
+.shows{display:flex;gap:4px;overflow:hidden}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:56px;max-width:1400px;margin:0 auto;padding:36px 32px 80px}
+.flag{display:inline-flex;align-items:center;gap:8px;background:var(--g);color:#fff;font:700 14px "Inter Tight","Noto Sans JP";padding:5px 12px 5px 10px}
+.flag::before{content:"";width:12px;height:13px;background:linear-gradient(#fff,#fff) 0 0/2px 100% no-repeat,linear-gradient(#fff,#fff) 2px 0/10px 8px no-repeat}
+.flag.ok{background:var(--ink)}
+.hl{margin:10px 0 6px;font:900 40px/1.4 "Noto Sans JP";color:var(--ink)}
+.hl span{background:var(--g);color:#fff;padding:0 10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.meta{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;color:var(--gr);margin:14px 0 20px}.meta b{color:var(--ink)}
+.assign{display:grid;grid-template-columns:90px 1fr;gap:10px 16px;border-top:2px solid var(--ink);padding-top:16px}
+.assign>.k{font:700 13px "Inter Tight","Noto Sans JP";color:var(--ink);padding-top:8px}
+.tt{display:flex;align-items:center;gap:12px;padding:3px 12px;border:1px solid var(--sm);background:#fff;margin-bottom:4px;font-size:14px}
+.tt-k{font-size:12px;font-weight:700;color:var(--gr);width:40px;flex:none}
+.tt.on{background:var(--gl);border-color:var(--g);color:var(--ink);font-weight:700}.tt.on .tt-k{color:var(--g)}.tt.on::after{content:"採用";margin-left:auto;white-space:nowrap;font-size:12px;color:var(--g)}
+.sec{display:flex;align-items:baseline;gap:14px;margin:40px 0 6px;border-top:2px solid var(--ink);padding-top:14px}.sec h3{margin:0;font:800 18px "Noto Sans JP";color:var(--ink)}.sec small{color:var(--gr);font-size:13px}
+.chap{display:grid;grid-template-columns:84px 1fr;gap:14px;margin-top:22px;border-top:1px solid var(--ink);padding-top:12px}
+.chap-t{font-variant-numeric:tabular-nums;font-weight:700;color:var(--g);font-size:14px;padding-top:6px}
+.chap h4{margin:0;font:800 20px/1.5 "Noto Sans JP";color:var(--ink)}
+.para{padding:10px 0;border-bottom:1px solid var(--sm)}.para p{margin:0;font-size:16px;line-height:2.05}
+.side{position:sticky;top:80px;align-self:start;display:flex;flex-direction:column;gap:14px}
+.box{background:#fff;border:1px solid var(--sm);padding:14px 16px}
+.box>.k{font:700 13px "Inter Tight","Noto Sans JP";color:var(--ink);display:flex;justify-content:space-between;margin-bottom:8px}.box>.k span{color:var(--gr);font-weight:500}
+.qbox>summary{cursor:pointer;list-style:none;margin-bottom:0;justify-content:flex-start}.qbox>summary span{margin-left:auto}.qbox>summary::-webkit-details-marker{display:none}.qbox>summary::before{content:'▸';margin-right:6px}.qbox[open]>summary{margin-bottom:8px}.qbox[open]>summary::before{content:'▾'}
+.qc{display:grid;grid-template-columns:1fr auto;padding:5px 0;border-top:1px solid var(--sm);font-size:14px}.qc b{font-variant-numeric:tabular-nums}
+.how{margin:0;display:grid;grid-template-columns:64px 1fr;gap:6px 12px;font-size:14px}.how dt{font-weight:700;color:var(--g)}.how dd{margin:0}
+.ckx{font-variant-numeric:tabular-nums}
+@media(max-width:1100px){.wrap{grid-template-columns:1fr;gap:28px}.side{position:static;order:-1}.hl{font-size:32px}}
+@media(max-width:760px){.nav{padding:0 14px;gap:12px}.shows{display:none}.wrap{padding:20px 14px 48px}.hl{font-size:26px}.assign{grid-template-columns:1fr}.chap{grid-template-columns:1fr;gap:4px}.chap h4{font-size:18px}}
